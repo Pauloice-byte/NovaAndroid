@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#101817" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="NOVA" android:textColor="#75E0C1" android:textSize="26sp" android:textStyle="bold" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Local assistant · Model not installed" android:textColor="#AABAB5" android:textSize="12sp" android:paddingBottom="10dp" />
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <TextView android:id="@+id/chat" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nova is ready. Download the local model to enable private AI conversations.\n\nYou can also ask me to open an app or set a reminder." android:textColor="#F2F7F5" android:textSize="15sp" android:lineSpacingExtra="5dp" />
+    </ScrollView>
+    <Button android:id="@+id/modelButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DOWNLOAD LOCAL AI MODEL (~400 MB)" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/prompt" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Tell Nova what to do…" android:textColor="#FFFFFF" android:textColorHint="#8A9994" android:backgroundTint="#16A085" android:inputType="textCapSentences|textMultiLine" android:maxLines="3" />
+        <ImageButton android:id="@+id/mic" android:layout_width="48dp" android:layout_height="wrap_content" android:src="@android:drawable/ic_btn_speak_now" android:contentDescription="Speak" android:backgroundTint="#20332E" />
+        <Button android:id="@+id/send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SEND" />
+    </LinearLayout>
+    <Button android:id="@+id/accessButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ENABLE OPTIONAL ACCESSIBILITY CONTROL" />
+</LinearLayout>
