@@ -1,0 +1,3 @@
+<resources>
+    <string name="nova_accessibility_description">Allows Nova to inspect visible interface text and perform user-approved navigation.</string>
+</resources>
