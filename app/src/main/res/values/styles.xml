@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Nova" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#16A085</item>
+        <item name="colorPrimaryVariant">#087E68</item>
+        <item name="colorSecondary">#75E0C1</item>
+        <item name="android:statusBarColor">#101817</item>
+        <item name="android:navigationBarColor">#101817</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
